@@ -3,7 +3,7 @@ body {
   margin: 0;
   background-color: #050505;
   color: white;
-  font-family: "Roboto", system-ui, sans-serif;
+  font-family: var(--font-main);
 }
 
 /* --- Watch Movie Button --- */

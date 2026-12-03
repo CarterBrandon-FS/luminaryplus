@@ -124,7 +124,7 @@ I am choosing Local Storage for this feature, so the app does not currently need
 
 ### Milestone 4
 
-⚙️ Overview - Write overview here.
+⚙️ Overview - This final week I will focus on making sure links work. I will also be testing the functionality to make sure everything is working as expected, and there are no bugs or errors to be found. Adding finialized finishes to it.
 <br>
 🌵 Challenges - Write challenges here.
 <br>

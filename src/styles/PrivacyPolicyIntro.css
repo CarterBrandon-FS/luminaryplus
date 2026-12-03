@@ -1,0 +1,35 @@
+/* Policy Page */
+
+.policy-page {
+  background-color: #050505;
+  color: #ffffff;
+  min-height: 100vh;
+  padding: 60px 20px;
+}
+
+.policy-content {
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.policy-page h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-family: var(--font-main);
+}
+
+.policy-content h2 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+.policy-content p {
+  color: var(--color-text);
+  margin-bottom: 15px;
+}
+
+.policy-content a {
+  color: #00d2ff;
+}

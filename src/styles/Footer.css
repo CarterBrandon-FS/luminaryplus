@@ -80,13 +80,19 @@
 }
 
 .footer-legal span:hover {
-  color: #fff;
+  color: #ffffff;
+}
+
+.footer-legal a {
+  color: #ffffff;
+  margin-left: 24px;
+  text-decoration: none;
 }
 
 /* Footer column links — same look the old <p> tags had. */
 .footer-column a {
   display: block;
-  color: #888;
+  color: #666666;
   font-size: 14px;
   margin: 12px 0;
   text-decoration: none;

@@ -43,7 +43,7 @@ function Footer() {
           <div className="footer-column">
             <h4>Support</h4>
             <Link to="/settings">Contact Us</Link>
-            <Link to="/settings">Return Policy</Link>
+            <Link to="/refund-policy">Refund Policy</Link>
           </div>
 
           <div className="footer-column">
@@ -92,9 +92,9 @@ function Footer() {
 
         <p>2026 Luminary+. All Rights Reserved.</p>
         <div className="footer-legal">
-          <span>Terms Of Use</span>
-          <span>Privacy Policy</span>
-          <span>Cookie Policy</span>
+          <Link to="/terms">Terms Of Use</Link>
+          <Link to="/privacy">Privacy Policy</Link>
+          <Link to="/cookies">Cookies Policy</Link>
         </div>
       </div>
 
