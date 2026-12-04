@@ -26,24 +26,32 @@ function Footer() {
           </div>
           <div className="footer-column">
             <h4>Movies</h4>
-            {/* No dedicated genre pages yet, so these run a search instead. */}
-            <Link to="/search?query=action">Genres</Link>
+
+            <Link to="/genres/movie">Genres</Link>
             <Link to="/search?query=popular">Trending</Link>
             <Link to="/search?query=new">New Releases</Link>
             <Link to="/search?query=popular">Popular</Link>
           </div>
           <div className="footer-column">
             <h4>Shows</h4>
-            {/* Series/kids pages now exist, so send people there. */}
-            <Link to="/series">Genres</Link>
+            <Link to="/genres/tv">Genres</Link>
             <Link to="/series">Trending</Link>
             <Link to="/series">New Releases</Link>
-            <Link to="/kids">Popular</Link>
+            <Link to="/series">Popular</Link>
           </div>
+
+          <div className="footer-column">
+            <h4>Kids</h4>
+            <Link to="/genres/kids">Genres</Link>
+            <Link to="/kids">Popular</Link>
+            <Link to="/kids">New Releases</Link>
+            <Link to="/kids">Family Favorites</Link>
+          </div>
+
           <div className="footer-column">
             <h4>Support</h4>
             <Link to="/settings">Contact Us</Link>
-            <Link to="/settings">Return Policy</Link>
+            <Link to="/refund-policy">Refund Policy</Link>
           </div>
 
           <div className="footer-column">
@@ -92,9 +100,9 @@ function Footer() {
 
         <p>2026 Luminary+. All Rights Reserved.</p>
         <div className="footer-legal">
-          <span>Terms Of Use</span>
-          <span>Privacy Policy</span>
-          <span>Cookie Policy</span>
+          <Link to="/terms">Terms Of Use</Link>
+          <Link to="/privacy">Privacy Policy</Link>
+          <Link to="/cookies">Cookies Policy</Link>
         </div>
       </div>
 

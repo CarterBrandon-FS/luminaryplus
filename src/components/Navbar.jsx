@@ -11,7 +11,10 @@ import { Link, useNavigate, useLocation } from "react-router-dom";
 import appLogo from "../assets/movielogo1.png";
 
 function Navbar() {
-  const [searchQuery, setSearchQuery] = useState("");
+  const [searchQuery, setSearchQuery] = useState(
+    () => new URLSearchParams(window.location.search).get("query") || "",
+  );
+
   const [isDropBoxOpen, setIsDropBoxOpen] = useState(false);
   const dropBoxRef = useRef(null);
   const navigateSearch = useNavigate();
@@ -34,16 +37,11 @@ function Navbar() {
 
   // the search bar that will show up when you click the search icon and will stay open after the search ahs been made or the page changes
 
-  useEffect(() => {
-    const params = new URLSearchParams(readLocation.search);
-    setSearchQuery(params.get("query") || "");
-  }, [readLocation.search]);
-
   function handleSearchSubmit(event) {
     event.preventDefault();
     const searchTerm = searchQuery.trim();
     if (searchTerm) {
-      navigateSearch(`/search?query=${encodeURLComponent(searchTerm)}`);
+      navigateSearch(`/search?query=${encodeURIComponent(searchTerm)}`);
     }
   }
 
@@ -113,8 +111,12 @@ function Navbar() {
 
       {/* Login sign up button thats placed on the end of the navbar */}
       <div className="user-action">
-        <button className="signup-btn">Sign Up</button>
-        <button className="login-btn">Login</button>
+        <Link to="/login" className="login-btn">
+          Login
+        </Link>
+        <Link to="/signup" className="signup-btn">
+          Sign Up
+        </Link>
         <FaUserCircle className="user-icon" />
         <NotificationBell />
         {/* Link it to the settings page */}

@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { getAdultTvShows, getTrending } from "../utils/tmdb";
+import { getAdultTvShows } from "../utils/tmdb";
 import HeroBanner from "../components/HeroBanner";
 import MovieRow from "../components/MovieRow";
 import "../styles/Dashboard.css";

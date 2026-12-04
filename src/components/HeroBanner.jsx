@@ -26,18 +26,31 @@ function HeroBanner({ movies }) {
     return isTv ? `/tv/${item.id}` : `/movie/${item.id}`;
   };
 
+  //   helper to safely get the title of movie or show
+
+  const getTitle = (item) => item.title || item.name || "Untitled";
+
+  // Helper to get the backdrop path of the movie or show
+  const getBackdrop = (item) => {
+    const path = item.backdrop_path || item.poster_path;
+    return path ? `https://image.tmdb.org/t/p/original${path}` : "";
+  };
+
   return (
     <div className="hero-container">
       <div
         className="hero-background-img"
         style={{
-          backgroundImage: `url(https://image.tmdb.org/t/p/original${mainMovie.backdrop_path})`,
+          backgroundImage: getBackdrop(mainMovie)
+            ? `url(${getBackdrop(mainMovie)})`
+            : "none",
+          backgroundColor: "#050505",
         }}
       >
         <div className="hero-gradient-overlay"></div>
 
         <div className="hero-text">
-          <h1>{mainMovie.title || mainMovie.name}</h1>
+          <h1>{getTitle(mainMovie)}</h1>
           <br />
           <p>{mainMovie.vote_average}/10</p>
           {/* Make the Watch Now button a link too! */}
@@ -56,15 +69,13 @@ function HeroBanner({ movies }) {
 
       <div className="hero-scroll-row" ref={scrollRef}>
         {scrollMovies.map((movie) => (
-          <Link
-            to={getPath(movie)} // <--- THIS IS THE FIX
-            key={movie.id}
-            className="hero-poster-card"
-          >
-            <img
-              src={`https://image.tmdb.org/t/p/w500${movie.poster_path}`}
-              alt={movie.title || movie.name}
-            />
+          <Link to={getPath(movie)} key={movie.id} className="hero-poster-card">
+            {movie.poster_path && (
+              <img
+                src={`https://image.tmdb.org/t/p/w500${movie.poster_path}`}
+                alt={getTitle(movie)}
+              />
+            )}
           </Link>
         ))}
       </div>
