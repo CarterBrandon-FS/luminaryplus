@@ -143,11 +143,17 @@ Please discuss the following:
 
 #### Changes
 
-- Since Milestone 3, I added hover effects to the movie cards (a slight scale-up animation). I also ensured that the Navbar and Footer persist globally across all pages, fixing the layout so the footer stays at the bottom of the screen even on short pages like the Login page.
+- Since Milestone 3, I added hover effects to the movie cards (a slight scale-up animation) and ensured the Navbar and Footer persist globally across all pages so the footer stays at the bottom even on short pages.
+- Added full Login and Signup pages (`/login`, `/signup`) and linked the Navbar Sign Up and Login buttons to them.
+- Added a dynamic Genres page (`/genres/:mediaType`) and routed all Footer links (Terms, Privacy, Cookies, Refund Policy, etc.) to real pages.
+- Added a `ScrollToTop` component so navigating between pages resets scroll position.
+- Fixed the TMDB token configuration so the app loads live movie data reliably in any environment.
 
 #### Styling
 
-- I used a combination of CSS Grid and Flexbox to create the layouts. For the theme, I used a custom dark mode with a brand cyan color (#00d2ff). I wrote all the CSS by hand in dedicated stylesheets (Dashboard.css, Header.css, Footer.css, etc.) to keep the styling organized and scalable. I also used Google Fonts to import Roboto for a clean, modern look.
+- **Framework/Library chosen:** Custom CSS (hand-written stylesheets using CSS Grid and Flexbox), with React Icons for iconography and Google Fonts (Roboto).
+- **Why I chose it:** Writing custom CSS gave me full control over the dark streaming-service theme and custom animations (hero carousel, expanding posters, stacked trilogy cards) without fighting a component library's defaults. It keeps the bundle small and let me match my Figma prototype closely.
+- For the theme, I used a custom dark mode with a brand cyan color (#00d2ff) and dedicated stylesheets (Dashboard.css, Navbar.css, Footer.css, Auth.css, Genres.css, etc.) to keep styling organized and scalable.
 
 #### Link To Overview Video
 
