@@ -8,24 +8,6 @@ import SettingTrialBanner from "../settingsoutput/SettingTrialBanner";
 
 import "../styles/Setting.css";
 
-// console.log(
-//   "SettingsIntro:",
-//   typeof SettingsIntro,
-//   Array.isArray(SettingsIntro),
-//   "AccountPanel:",
-//   typeof AccountPanel,
-//   Array.isArray(AccountPanel),
-//   "FaqSection:",
-//   typeof FaqSection,
-//   Array.isArray(FaqSection),
-//   "SupportSection:",
-//   typeof SupportSection,
-//   Array.isArray(SupportSection),
-//   "SettingsTrialBanner:",
-//   typeof SettingsTrialBanner,
-//   Array.isArray(SettingsTrialBanner),
-// );
-
 function Setting() {
   const [posters, setPosters] = useState([]);
 

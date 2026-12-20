@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
 function ScrollToTop() {
-  const { pathname } = useLocation();
+  const { routePath } = useLocation();
 
   useEffect(() => {
     // when the url path changes, scroll to the top of the page
@@ -13,7 +13,7 @@ function ScrollToTop() {
         behavior: "instant",
       });
     }, 0);
-  }, [pathname]);
+  }, [routePath]);
 
   return null;
 }

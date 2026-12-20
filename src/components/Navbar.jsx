@@ -1,11 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-import {
-  FaCog,
-  FaUserCircle,
-  FaMicrophone,
-  FaSearch,
-  FaAngleDown,
-} from "react-icons/fa";
+import { FaCog, FaUserCircle, FaSearch, FaAngleDown } from "react-icons/fa";
 import NotificationBell from "./NotificationBell";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import appLogo from "../assets/movielogo1.png";
@@ -104,16 +98,19 @@ function Navbar() {
           value={searchQuery}
           onChange={(event) => setSearchQuery(event.target.value)}
         />
-
-        {/* the microphone icon will be placed at the end of the search pill */}
-        <FaMicrophone className="mic-icon" aria-hidden="true" />
       </form>
 
       {/* Login sign up button thats placed on the end of the navbar */}
       <div className="user-action">
-        <button className="signup-btn">Sign Up</button>
-        <button className="login-btn">Login</button>
-        <FaUserCircle className="user-icon" />
+        <Link to="/signup" className="signup-btn">
+          Sign Up
+        </Link>
+        <Link to="/login" className="login-btn">
+          Login
+        </Link>
+        <Link to="/settings" className="user-icon">
+          <FaUserCircle className="settings-icon" />
+        </Link>
         <NotificationBell />
         {/* Link it to the settings page */}
         <Link to="/settings" className="settings-icon-link">

@@ -91,8 +91,6 @@ function Search() {
 
   return (
     <div className="search-page">
-      {/* <Header /> */}
-
       <main className="search-content">
         {query && (
           <h1 className="search-heading">
@@ -160,8 +158,6 @@ function Search() {
           </div>
         </section>
       </main>
-
-      {/* <Footer /> */}
     </div>
   );
 }

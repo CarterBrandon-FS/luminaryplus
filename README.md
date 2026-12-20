@@ -76,6 +76,11 @@ Please discuss the following:
 - Name: User / Setting (in Progress)
 - Purpose: Will display the user's saved "Watchlist" and allow them to manage their account preferences and app settings.
 
+#### Page #5
+
+- Name: Subscription (in Progress)
+  -Purpose: Will allow users to pick the subscription of their choice to become a member of Luminary+ and receive benefits associated with it. Actual Subscribing is just for show at the moment but it does resemble a full experience of a valid streaming service page.
+
 #### Remember that creating a project board, issues, and milestones is 50% of your grade!
 
 If you are having trouble, contact your instructor ASAP, you might need to be part of the ePortoflio group to have better access.
@@ -126,11 +131,11 @@ I am choosing Local Storage for this feature, so the app does not currently need
 
 ⚙️ Overview - This final week I will focus on making sure links work. I will also be testing the functionality to make sure everything is working as expected, and there are no bugs or errors to be found. Adding finialized finishes to it.
 <br>
-🌵 Challenges - Write challenges here.
+🌵 Challenges - My biggest struggles this week were related to navigation and user experience. First, I had a hard time getting the Footer links (Terms of Use, Privacy Policy, Cookie Policy) to actually route to their intended pages, which required me to restructure how my routes were set up in `App.jsx`. Second, when clicking a link to go to a new page, the browser would keep the user scrolled halfway down the screen instead of jumping to the top. I had to research and implement a `ScrollToTop` component to fix this.
 <br>
-🏆 Accomplishments - Write Accomplishments here.
+🏆 Accomplishments - I successfully completed the Luminary+ application. It looks visually appealing, pulls real data from TMDB, handles routing flawlessly, and has a clean, error-free build. I am proud of the final result.
 <br>
-🔮 Next Steps - Write your next steps here.
+🔮 Next Steps - Moving forward, I plan to continue learning React and eventually connect a real backend (like Node.js and MongoDB) to Luminary+ or similar future projects so users can create real accounts and save their watchlists permanently to a database.
 
 <br>
 
@@ -138,11 +143,11 @@ Please discuss the following:
 
 #### Changes
 
-- Discuss any changes or updates that you have made to your site since Milestone #3.
+- Since Milestone 3, I added hover effects to the movie cards (a slight scale-up animation). I also ensured that the Navbar and Footer persist globally across all pages, fixing the layout so the footer stays at the bottom of the screen even on short pages like the Login page.
 
 #### Styling
 
-- Discuss the process you used to style your page.
+- I used a combination of CSS Grid and Flexbox to create the layouts. For the theme, I used a custom dark mode with a brand cyan color (#00d2ff). I wrote all the CSS by hand in dedicated stylesheets (Dashboard.css, Header.css, Footer.css, etc.) to keep the styling organized and scalable. I also used Google Fonts to import Roboto for a clean, modern look.
 
 #### Link To Overview Video
 
@@ -166,7 +171,7 @@ Please discuss the following:
   - Detail Page
     -Subscription Page
 - Node/Express Backend
-- A Mongo DB Element OR Local Storage for persistent data
+- Local Storage for persistent data
 - Connect to at least 1 free API
 - The project must use at least 2 different libraries, not including React itself
   - One of these libraries you will create a tutorial for in Exercise 01
